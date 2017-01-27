@@ -11,11 +11,11 @@ struct ImDrawVert {\
 }
    ```
 
-2. Use just the `SDL_Texture` pointer as your `TexID`
+2. Use the `SDL_Texture` pointer as your `TexID`
 
 3. Use something like this code to draw:
 
-```
+   ```
 void Window::RenderImGuiDrawData() {
     ImDrawData *draw_data=ImGui::GetDrawData();
     if(!draw_data) {
@@ -60,4 +60,4 @@ void Window::RenderImGuiDrawData() {
     }
     SDL_RenderSetClipRect(m_renderer,NULL);
 }
-```
+   ```
