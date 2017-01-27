@@ -1,13 +1,14 @@
 1. Add to your project's copy of `imconfig.h`:
 
-    #define ImDrawIdx unsigned int
+   ```
+#define ImDrawIdx unsigned int
 
-    #define IMGUI_OVERRIDE_DRAWVERT_STRUCT_LAYOUT \
-    struct ImDrawVert {\
-        ImVec2 pos;\
-        ImU32 col;\
-        ImVec2 uv;\
-    }
+#define IMGUI_OVERRIDE_DRAWVERT_STRUCT_LAYOUT \
+struct ImDrawVert {\
+    ImVec2 pos;\
+    ImU32 col;\
+    ImVec2 uv;\
+}
 
 
 2. Use just the `SDL_Texture` pointer as your `TexID`
